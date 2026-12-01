@@ -1,5 +1,4 @@
-[7:04 م، 2026/12/1] inkoradigitalsolutions: https://ibb.co/8nRFW2hz
-[7:05 م، 2026/12/1] @A.M300: <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -14,80 +13,95 @@
     box-sizing: border-box;
 }
 
+html, body {
+    width: 100%;
+    min-height: 100%;
+}
+
 body {
     font-family: Arial, sans-serif;
     background: #080808;
     color: #fff;
     min-height: 100vh;
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
     padding: 20px;
 }
 
 .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     width: 100%;
     max-width: 420px;
+    margin: auto;
     text-align: center;
     background: linear-gradient(145deg,#171717,#0c0c0c);
     border: 1px solid #c5a044;
     border-radius: 24px;
-    padding: 35px 25px;
+    padding: 30px 25px;
     box-shadow: 0 0 35px rgba(212,175,55,.15);
 }
 
-/* LINKORA LOGO */
 .logo {
+    display: block;
     width: 145px;
     height: 145px;
+    max-width: 100%;
     object-fit: contain;
     border-radius: 50%;
     margin: 0 auto 12px;
-    display: block;
     border: 2px solid #d4af37;
     box-shadow: 0 0 22px rgba(212,175,55,.25);
+    flex-shrink: 0;
 }
 
 .brand {
+    display: block;
+    width: 100%;
     color: #d4af37;
     font-size: 13px;
     letter-spacing: 5px;
-    margin-bottom: 28px;
+    margin-bottom: 25px;
 }
 
 .line {
+    display: block;
     width: 65px;
     height: 2px;
     background: #d4af37;
     margin: 0 auto 25px;
+    flex-shrink: 0;
 }
 
 h1 {
+    display: block;
+    width: 100%;
     color: #e5c36b;
     font-size: 28px;
     margin-bottom: 10px;
 }
 
 .subtitle {
+    display: block;
+    width: 100%;
     color: #aaa;
     font-size: 14px;
-    margin-bottom: 30px;
+    margin-bottom: 25px;
 }
 
 .btn {
     display: block;
+    width: 100%;
     text-decoration: none;
     padding: 16px;
-    margin: 15px 0;
+    margin: 8px 0;
     border-radius: 12px;
     font-size: 16px;
     font-weight: bold;
-    transition: .3s;
-}
-
-.btn:hover {
-    transform: translateY(-3px);
-    opacity: .9;
+    flex-shrink: 0;
 }
 
 .call {
@@ -106,12 +120,19 @@ h1 {
 }
 
 footer {
-    margin-top: 32px;
+    display: block;
+    position: static;
+    float: none;
+    clear: both;
+    width: 100%;
+    margin-top: 28px;
     padding-top: 20px;
     border-top: 1px solid #333;
     color: #888;
     font-size: 12px;
     line-height: 2;
+    text-align: center;
+    flex-shrink: 0;
 }
 
 footer strong {
@@ -123,12 +144,27 @@ footer a {
     color: #d4af37;
     text-decoration: none;
 }
+
+@media (max-width: 360px) {
+    .container {
+        padding: 25px 18px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .logo {
+        width: 125px;
+        height: 125px;
+    }
+}
 </style>
 </head>
 
 <body>
 
-<div class="container">
+<main class="container">
 
     <img
       class="logo"
@@ -171,7 +207,7 @@ footer a {
         © 2026 All Rights Reserved
     </footer>
 
-</div>
+</main>
 
 </body>
 </html>
